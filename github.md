@@ -1,4 +1,4 @@
-repo: larenton/ClairePacks
+repo: Bay-Pines/KlairePacks
 branch: main
 
 ## Last sync
